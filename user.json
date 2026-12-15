@@ -3,12 +3,12 @@
     "user1": {
       "password": "123",
       "banned": false,
-      "expiresAt": 1800000000000
+      "expiresAt": "2027-01-15"
     },
     "user2": {
       "password": "456",
       "banned": false,
-      "expiresAt": 1800000000000
+      "expiresAt": "2027-03-01"
     }
   }
 }
