@@ -3,12 +3,12 @@
     "cimangcu": {
       "password": "123",
       "banned": false,
-      "expiresAt": "2026-16-13"
+      "expiresAt": "2026-17-12"
     },
     "user2": {
       "password": "456",
       "banned": false,
-      "expiresAt": "2026-16-13"
+      "expiresAt": "2026-17-12"
     }
   }
 }
