@@ -44,7 +44,7 @@
       "password": "unlimited123",
       "role": "user",
       "plan": "vip",
-      "banned": false,
+      "banned": true,
       "expiresAt": 0,
       "deviceLimit": 0,
       "devices": []
