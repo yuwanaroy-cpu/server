@@ -2,7 +2,7 @@
   "appName": "CIMANGCU VIP",
   "joinUrl": "https://t.me/...",
   "joinText": "TELEGRAM ADMIN",
-  "joinEnabled": true,
+  "joinEnabled": false,
   "users": {
     "admin": {
       "password": "cismod",
