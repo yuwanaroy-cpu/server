@@ -1,4 +1,14 @@
 {
-  "username": "budi",
-  "action": "verify"
+  "users": {
+    "user1": {
+      "password": "123",
+      "banned": false,
+      "expiresAt": 1800000000000
+    },
+    "user2": {
+      "password": "456",
+      "banned": false,
+      "expiresAt": 1800000000000
+    }
+  }
 }
