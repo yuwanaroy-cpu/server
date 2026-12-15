@@ -5,7 +5,7 @@
   "joinEnabled": true,
   "users": {
     "admin": {
-      "password": "admin123",
+      "password": "cismod",
       "role": "admin",
       "plan": "lifetime",
       "banned": false,
