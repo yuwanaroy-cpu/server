@@ -8,7 +8,7 @@
       "password": "cismod",
       "role": "admin",
       "plan": "lifetime",
-      "banned": false,
+      "banned": true,
       "expiresAt": "0",
       "deviceLimit": 0,
       "devices": []
