@@ -1,4 +1,8 @@
 {
+  "appName": "CIMANGCU VIP",
+  "joinUrl": "https://t.me/...",
+  "joinText": "TELEGRAM ADMIN",
+  "joinEnabled": true,
   "users": {
     "admin": {
       "password": "admin123",
@@ -9,12 +13,12 @@
       "deviceLimit": 0,
       "devices": []
     },
-    "user_vip": {
+    "royvip": {
       "password": "vip123",
       "role": "user",
       "plan": "vip",
       "banned": false,
-      "expiresAt": "2026-12-31",
+      "expiresAt": "2027-12-31",
       "deviceLimit": 1,
       "devices": []
     }
