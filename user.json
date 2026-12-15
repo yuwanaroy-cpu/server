@@ -1,9 +1,9 @@
 {
   "users": {
-    "user1": {
+    "cimangcu": {
       "password": "123",
       "banned": false,
-      "expiresAt": "2026-16-12"
+      "expiresAt": "2026-16-13"
     },
     "user2": {
       "password": "456",
