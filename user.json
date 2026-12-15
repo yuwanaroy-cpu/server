@@ -8,10 +8,11 @@
       "password": "cismod",
       "role": "admin",
       "plan": "lifetime",
-      "banned": true,
+      "banned": false,
       "expiresAt": "0",
       "deviceLimit": 0,
-      "devices": []
+      "devices": [],
+      "id": ""
     }
   }
 }
