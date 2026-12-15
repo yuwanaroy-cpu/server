@@ -1,14 +1,53 @@
+
 {
+  "appName": "CIMANGCU VIP",
+  "joinUrl": "https://t.me/username_grup",
+  "joinText": "JOIN TELEGRAM",
+  "joinEnabled": true,
+
   "users": {
-    "cimangcu": {
-      "password": "123",
+    "admin": {
+      "password": "admin123",
+      "role": "admin",
+      "plan": "lifetime",
       "banned": false,
-      "expiresAt": "2026-12-19"
+      "expiresAt": 0,
+      "deviceLimit": 0,
+      "devices": []
     },
-    "user2": {
-      "password": "456",
+
+    "user_vip": {
+      "password": "vip123",
+      "role": "user",
+      "plan": "vip",
       "banned": false,
-      "expiresAt": "2026-12-17"
+      "expiresAt": 1798761600000,
+      "deviceLimit": 1,
+      "devices": [
+        "ANDROID_ID_PENGGUNA"
+      ]
+    },
+
+    "user_trial": {
+      "password": "trial123",
+      "role": "user",
+      "plan": "trial",
+      "banned": false,
+      "expiresAt": 1796173200000,
+      "deviceLimit": 1,
+      "devices": [
+        "ANDROID_ID_PENGGUNA"
+      ]
+    },
+
+    "user_unlimited": {
+      "password": "unlimited123",
+      "role": "user",
+      "plan": "vip",
+      "banned": false,
+      "expiresAt": 0,
+      "deviceLimit": 0,
+      "devices": []
     }
   }
 }
