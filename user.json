@@ -12,15 +12,6 @@
       "expiresAt": "0",
       "deviceLimit": 0,
       "devices": []
-    },
-    "royvip": {
-      "password": "vip123",
-      "role": "user",
-      "plan": "vip",
-      "banned": false,
-      "expiresAt": "2027-12-31",
-      "deviceLimit": 1,
-      "devices": []
     }
   }
 }
