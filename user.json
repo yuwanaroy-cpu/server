@@ -1,17 +1,18 @@
 {
   "appName": "Cimangcu VIP",
-  "joinEnabled": true,
-  "joinText": "JOIN CHANNEL",
   "joinUrl": "https://t.me/cimangcu",
+  "joinText": "JOIN CHANNEL",
+  "joinEnabled": true,
   "users": {
-    "namauser": {
-      "password": "123",
+    "cismod": {
+      "password": "cismod",
       "banned": false,
-      "expiresAt": "2026-12-31",
-      "deviceLimit": 1,
+      "expiresAt": "2030-12-30",
+      "deviceLimit": 2,
       "devices": [],
-      "role": "user",
-      "plan": "vip"
+      "role": "admin",
+      "plan": "vip",
+      "id": ""
     }
   }
 }
