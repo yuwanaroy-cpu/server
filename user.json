@@ -9,7 +9,9 @@
       "banned": false,
       "expiresAt": "2030-12-30",
       "deviceLimit": 2,
-      "devices": [],
+      "devices": [
+        "9872d3cdd139b8ff"
+      ],
       "role": "admin",
       "plan": "vip",
       "id": ""
