@@ -3,9 +3,9 @@
   "joinEnabled": true,
   "joinText": "JOIN CHANNEL",
   "joinUrl": "https://t.me/cimangcu",
-  "users": {
+  "user": {
     "namauser": {
-      "password": "password123",
+      "password": "123",
       "banned": false,
       "expiresAt": "2026-12-17",
       "deviceLimit": 1,
