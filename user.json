@@ -1,18 +1,17 @@
 {
-  "appName": "CIMANGCU VIP",
-  "joinUrl": "https://t.me/...",
-  "joinText": "TELEGRAM ADMIN",
-  "joinEnabled": false,
+  "appName": "Cimangcu VIP",
+  "joinEnabled": true,
+  "joinText": "JOIN CHANNEL",
+  "joinUrl": "https://t.me/cimangcu",
   "users": {
-    "admin": {
-      "password": "cismod",
-      "role": "admin",
-      "plan": "lifetime",
+    "namauser": {
+      "password": "password123",
       "banned": false,
-      "expiresAt": "0",
-      "deviceLimit": 0,
+      "expiresAt": "2026-12-17",
+      "deviceLimit": 1,
       "devices": [],
-      "id": ""
+      "role": "user",
+      "plan": "vip"
     }
   }
 }
