@@ -7,7 +7,7 @@
     "namauser": {
       "password": "123",
       "banned": false,
-      "expiresAt": "2026-12-17",
+      "expiresAt": "2026-12-31",
       "deviceLimit": 1,
       "devices": [],
       "role": "user",
