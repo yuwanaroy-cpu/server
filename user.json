@@ -1,6 +1,16 @@
 [
   {
     "id": "",
+    "username": "cimangcu",
+    "password": "cimangcu",
+    "expiresAt": "2026-12-20",
+    "allowOffline": true,
+    "devices": [],
+    "deviceLimit": 0,
+    "plan": "free"
+  },
+  {
+    "id": "",
     "username": "cismod",
     "password": "cismod",
     "expiresAt": "0",
