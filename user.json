@@ -875,15 +875,6 @@
     "deviceLimit": 1
   },
   {
-    "id": "b7ece88572715100",
-    "username": "audi",
-    "password": "audi",
-    "expiresAt": "2027-09-09",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
     "id": "bc1a4591c757c5db",
     "username": "hantu",
     "password": "muslim",
