@@ -628,9 +628,7 @@
     "password": "cimangcu",
     "expiresAt": "2027-10-28",
     "allowOffline": true,
-    "devices": [
-      "fa310a28d7b0556c"
-    ],
+    "devices": [],
     "deviceLimit": 1
   },
   {
