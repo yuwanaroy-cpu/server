@@ -225,15 +225,6 @@
     "deviceLimit": 1
   },
   {
-    "id": "20f34078b6c01e39",
-    "username": "cismod",
-    "password": "cismod",
-    "expiresAt": "2027-09-20",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
     "id": "22e3b8e1b0b8be9e",
     "username": "bram",
     "password": "bram",
