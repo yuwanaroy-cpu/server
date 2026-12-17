@@ -625,18 +625,6 @@
     "deviceLimit": 1
   },
   {
-    "id": "fa310a28d7b0556c",
-    "username": "cimangcu",
-    "password": "cimangcu",
-    "expiresAt": "2027-10-28",
-    "allowOffline": true,
-    "devices": [
-      "fa310a28d7b0556c"
-    ],
-    "deviceLimit": 1,
-    "role": "admin"
-  },
-  {
     "id": "8285f430150d2f2a",
     "username": "clone",
     "password": "clone",
