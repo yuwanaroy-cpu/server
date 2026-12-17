@@ -27,15 +27,6 @@
     "deviceLimit": 1
   },
   {
-    "id": "03debb7f0be372b5",
-    "username": "quen",
-    "password": "quen",
-    "expiresAt": "2027-11-21",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
     "id": "0402961640065c9b",
     "username": "123",
     "password": "123",
