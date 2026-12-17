@@ -620,7 +620,8 @@
     "devices": [
       "fa310a28d7b0556c"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "admin"
   },
   {
     "id": "8285f430150d2f2a",
