@@ -1,5 +1,18 @@
 [
   {
+    "id": "",
+    "username": "cismod",
+    "password": "cismod",
+    "expiresAt": "0",
+    "allowOffline": true,
+    "devices": [
+      "9872d3cdd139b8ff",
+      "fa310a28d7b0556c"
+    ],
+    "deviceLimit": 2,
+    "role": "admin"
+  },
+  {
     "id": "01f4151bd2b8c868",
     "username": "fadhil",
     "password": "fadhil",
