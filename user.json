@@ -848,15 +848,6 @@
     "deviceLimit": 1
   },
   {
-    "id": "b4bb177e5e35214f",
-    "username": "quen",
-    "password": "quen",
-    "expiresAt": "2027-10-22",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
     "id": "b7881ca67c030004",
     "username": "hezron",
     "password": "hezron",
