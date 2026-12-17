@@ -4,6 +4,26 @@
   "joinText": "JOIN CHANNEL",
   "joinEnabled": true,
   "users": {
+    "123": {
+      "password": "123",
+      "banned": false,
+      "expiresAt": "2026-12-31",
+      "deviceLimit": 2,
+      "devices": [],
+      "role": "user",
+      "plan": "vip",
+      "id": "0402961640065c9b"
+    },
+    "235": {
+      "password": "235",
+      "banned": false,
+      "expiresAt": "2026-12-28",
+      "deviceLimit": 2,
+      "devices": [],
+      "role": "user",
+      "plan": "vip",
+      "id": "bdfbca76d0b83440"
+    },
     "fadhil": {
       "password": "fadhil",
       "banned": false,
@@ -43,16 +63,6 @@
       "role": "user",
       "plan": "vip",
       "id": "b4bb177e5e35214f"
-    },
-    "123": {
-      "password": "123",
-      "banned": false,
-      "expiresAt": "2026-12-31",
-      "deviceLimit": 2,
-      "devices": [],
-      "role": "user",
-      "plan": "vip",
-      "id": "0402961640065c9b"
     },
     "rahman": {
       "password": "rahman",
@@ -1003,16 +1013,6 @@
       "role": "user",
       "plan": "vip",
       "id": "bce4d8f9c0ac62f5"
-    },
-    "235": {
-      "password": "235",
-      "banned": false,
-      "expiresAt": "2026-12-28",
-      "deviceLimit": 2,
-      "devices": [],
-      "role": "user",
-      "plan": "vip",
-      "id": "bdfbca76d0b83440"
     },
     "Mfirdaus": {
       "password": "Mfirdaus",
