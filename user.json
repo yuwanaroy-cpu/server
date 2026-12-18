@@ -897,16 +897,6 @@
     "deviceLimit": 1
   },
   {
-    "id": "dc3cf1f82cb2f407",
-    "username": "sorban",
-    "password": "palid",
-    "expiresAt": "0",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1,
-    "plan": "lifetime"
-  },
-  {
     "id": "dd6df0068bd20484",
     "username": "zainal",
     "password": "zainal",
