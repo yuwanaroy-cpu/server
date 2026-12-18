@@ -257,51 +257,6 @@
     "deviceLimit": 1
   },
   {
-    "id": "26f9ba81a7e57c84",
-    "username": "dpo",
-    "password": "clone",
-    "expiresAt": "2027-08-21",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "291fee019950d8c2",
-    "username": "Mandika",
-    "password": "andika",
-    "expiresAt": "2027-09-13",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "29ada81df05aab12",
-    "username": "juve",
-    "password": "1976",
-    "expiresAt": "2026-12-30",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "2a9dcdb461cd9468",
-    "username": "Msamsul",
-    "password": "samsul",
-    "expiresAt": "2027-09-13",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "2d1ea9a92b4434a2",
-    "username": "prabu",
-    "password": "prabu",
-    "expiresAt": "2027-10-06",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
     "id": "011a7341cdf77572",
     "username": "fajar",
     "password": "fajar",
