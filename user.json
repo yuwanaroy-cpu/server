@@ -78,21 +78,14 @@
     "deviceLimit": 1
   },
   {
-    "id": "0b7735a50a196403",
-    "username": "andre",
-    "password": "andre",
-    "expiresAt": "2027-11-02",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
     "id": "0b98c1fe8a571f6c",
     "username": "octa",
     "password": "octa",
     "expiresAt": "2027-02-16",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "0b98c1fe8a571f6c"
+    ],
     "deviceLimit": 1
   },
   {
@@ -101,7 +94,9 @@
     "password": "rio",
     "expiresAt": "2026-12-22",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "0be52926dd6774d4"
+    ],
     "deviceLimit": 1
   },
   {
@@ -119,7 +114,9 @@
     "password": "indra",
     "expiresAt": "2027-02-12",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "0e2f82ec5bc1f9be"
+    ],
     "deviceLimit": 1
   },
   {
@@ -128,7 +125,9 @@
     "password": "frn2",
     "expiresAt": "2027-01-25",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "1108733c7f2d7b93"
+    ],
     "deviceLimit": 1
   },
   {
@@ -137,17 +136,22 @@
     "password": "ervin",
     "expiresAt": "2027-01-28",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "1212b0f7edc389ce"
+    ],
     "deviceLimit": 1
   },
   {
     "id": "14b3e42ad88f36f1",
     "username": "kumis",
     "password": "kumis",
-    "expiresAt": "3026-06-07",
+    "expiresAt": "0",
     "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
+    "devices": [
+      "14b3e42ad88f36f1"
+    ],
+    "deviceLimit": 1,
+    "plan": "lifetime"
   },
   {
     "id": "170cb6b62ee311eb",
@@ -155,7 +159,9 @@
     "password": "shark",
     "expiresAt": "2027-01-16",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "170cb6b62ee311eb"
+    ],
     "deviceLimit": 1
   },
   {
