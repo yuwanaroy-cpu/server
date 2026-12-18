@@ -437,21 +437,14 @@
     "deviceLimit": 1
   },
   {
-    "id": "58eb3ba13b8942eb",
-    "username": "miun",
-    "password": "miun",
-    "expiresAt": "2026-12-31",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
     "id": "594c9b98d800b88c",
     "username": "wrida",
     "password": "wrida",
     "expiresAt": "2027-02-28",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "594c9b98d800b88c"
+    ],
     "deviceLimit": 1
   },
   {
@@ -460,16 +453,9 @@
     "password": "naf",
     "expiresAt": "2027-01-02",
     "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "60e11d41977bf034",
-    "username": "panda",
-    "password": "panda",
-    "expiresAt": "2027-10-12",
-    "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "604df34a1f56431c"
+    ],
     "deviceLimit": 1
   },
   {
@@ -478,7 +464,9 @@
     "password": "arman",
     "expiresAt": "2026-12-28",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "6193d0d16e1eedbf"
+    ],
     "deviceLimit": 1
   },
   {
