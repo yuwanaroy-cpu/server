@@ -1027,7 +1027,9 @@
     "password": "hasbi",
     "expiresAt": "2027-01-06",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "411c5b7d2264f39d"
+    ],
     "deviceLimit": 1
   },
   {
@@ -1036,7 +1038,9 @@
     "password": "magang",
     "expiresAt": "2027-02-08",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "03b0cb31aba195ef"
+    ],
     "deviceLimit": 1
   },
   {
@@ -1045,7 +1049,9 @@
     "password": "mbg",
     "expiresAt": "2026-12-23",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "a6536b5684648836"
+    ],
     "deviceLimit": 1
   },
   {
@@ -1054,7 +1060,9 @@
     "password": "rani2",
     "expiresAt": "2027-01-09",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "91f4006cb0248758"
+    ],
     "deviceLimit": 1
   },
   {
@@ -1063,7 +1071,9 @@
     "password": "sander",
     "expiresAt": "2027-01-09",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "2da1d5d74b913a5c"
+    ],
     "deviceLimit": 1
   },
   {
