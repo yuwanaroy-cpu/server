@@ -215,7 +215,9 @@
     "password": "ayoy",
     "expiresAt": "2027-01-17",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "e21cd531ddcfbeb8"
+    ],
     "deviceLimit": 1
   },
   {
@@ -224,14 +226,16 @@
     "password": "fredy",
     "expiresAt": "2027-01-03",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "1fde1e0cf2734be5"
+    ],
     "deviceLimit": 1
   },
   {
     "id": "4377180f8bc838f4",
     "username": "ojol",
     "password": "jemundo",
-    "expiresAt": "3026-07-08",
+    "expiresAt": "0",
     "allowOffline": true,
     "devices": [
       "4377180f8bc838f4"
@@ -244,7 +248,9 @@
     "password": "bram",
     "expiresAt": "2026-12-25",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "22e3b8e1b0b8be9e"
+    ],
     "deviceLimit": 1
   },
   {
@@ -253,7 +259,9 @@
     "password": "dedy",
     "expiresAt": "2027-02-27",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "23aaed0ca3d04986"
+    ],
     "deviceLimit": 1
   },
   {
