@@ -982,14 +982,16 @@
     "password": "irawan",
     "expiresAt": "2027-01-23",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "f0a97948a43d1453"
+    ],
     "deviceLimit": 1
   },
   {
     "id": "f45ce2f7e35f43fe",
-    "username": "cuanki",
+    "username": "mang",
     "password": "cuanki",
-    "expiresAt": "2030-12-28",
+    "expiresAt": "0",
     "allowOffline": true,
     "devices": [],
     "deviceLimit": 1
@@ -1000,7 +1002,9 @@
     "password": "driver",
     "expiresAt": "2027-09-12",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "f899167d168a00d0"
+    ],
     "deviceLimit": 1
   },
   {
@@ -1009,7 +1013,9 @@
     "password": "iqbal",
     "expiresAt": "2027-03-02",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "fabdc30dbabc7c66"
+    ],
     "deviceLimit": 1
   },
   {
