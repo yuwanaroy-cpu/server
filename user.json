@@ -397,7 +397,9 @@
     "password": "arief",
     "expiresAt": "2027-03-10",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "51cacd03b4169a35"
+    ],
     "deviceLimit": 1
   },
   {
@@ -406,26 +408,22 @@
     "password": "vegeta",
     "expiresAt": "2026-12-21",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "51f4a83f48a2c438"
+    ],
     "deviceLimit": 1
   },
   {
     "id": "549894fbef895d01",
     "username": "lingga",
     "password": "vip05",
-    "expiresAt": "2035-12-31",
+    "expiresAt": "0",
     "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "56ac271bc7b1ef07",
-    "username": "redmi8",
-    "password": "redmi8",
-    "expiresAt": "2026-12-30",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
+    "devices": [
+      "549894fbef895d01"
+    ],
+    "deviceLimit": 1,
+    "plan": "lifetime"
   },
   {
     "id": "56f8498ca0c2aa46",
@@ -433,7 +431,9 @@
     "password": "ria",
     "expiresAt": "2026-12-26",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "56f8498ca0c2aa46"
+    ],
     "deviceLimit": 1
   },
   {
