@@ -105,7 +105,9 @@
     "password": "idris",
     "expiresAt": "2027-01-22",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "0c368eb232bdb9e0"
+    ],
     "deviceLimit": 1
   },
   {
