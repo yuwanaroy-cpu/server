@@ -28,7 +28,9 @@
     "password": "fadhil",
     "expiresAt": "2026-12-23",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "01f4151bd2b8c868"
+    ],
     "deviceLimit": 1
   },
   {
@@ -37,7 +39,9 @@
     "password": "budi",
     "expiresAt": "2026-12-27",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "02e6ab1035c77004"
+    ],
     "deviceLimit": 1
   },
   {
@@ -46,7 +50,9 @@
     "password": "123",
     "expiresAt": "2026-12-31",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "0402961640065c9b"
+    ],
     "deviceLimit": 1
   },
   {
@@ -55,7 +61,9 @@
     "password": "rahman",
     "expiresAt": "2027-01-01",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "0591181b6b81ccd7"
+    ],
     "deviceLimit": 1
   },
   {
@@ -64,7 +72,9 @@
     "password": "aat",
     "expiresAt": "2026-12-29",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "06273a2d68be5164"
+    ],
     "deviceLimit": 1
   },
   {
