@@ -41,15 +41,6 @@
     "deviceLimit": 1
   },
   {
-    "id": "0377882c06748ddf",
-    "username": "yunda",
-    "password": "yunda",
-    "expiresAt": "2026-12-04",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
     "id": "0402961640065c9b",
     "username": "123",
     "password": "123",
@@ -144,15 +135,6 @@
     "username": "kumis",
     "password": "kumis",
     "expiresAt": "3026-06-07",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "166ca31f775d99f1",
-    "username": "sugar",
-    "password": "dadi",
-    "expiresAt": "2026-12-10",
     "allowOffline": true,
     "devices": [],
     "deviceLimit": 1
