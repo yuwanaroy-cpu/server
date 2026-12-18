@@ -890,9 +890,11 @@
     "id": "d0c6064af93417c4",
     "username": "boy",
     "password": "boy",
-    "expiresAt": "3026-06-24",
+    "expiresAt": "0",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "d0c6064af93417c4"
+    ],
     "deviceLimit": 1
   },
   {
@@ -901,35 +903,20 @@
     "password": "willy",
     "expiresAt": "2026-12-19",
     "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "d7aded061dcb3283",
-    "username": "driver",
-    "password": "driver",
-    "expiresAt": "2026-12-30",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "db15c5030ad73ae8",
-    "username": "heru",
-    "password": "heru",
-    "expiresAt": "2027-09-13",
-    "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "d5bf54fa36e8ab4d"
+    ],
     "deviceLimit": 1
   },
   {
     "id": "dc3cf1f82cb2f407",
     "username": "sorban",
     "password": "palid",
-    "expiresAt": "2026-12-29",
+    "expiresAt": "0",
     "allowOffline": true,
     "devices": [],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "plan": "lifetime"
   },
   {
     "id": "dd6df0068bd20484",
