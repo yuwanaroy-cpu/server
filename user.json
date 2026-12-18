@@ -307,7 +307,9 @@
     "password": "fajar",
     "expiresAt": "2027-02-18",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "011a7341cdf77572"
+    ],
     "deviceLimit": 1
   },
   {
@@ -316,7 +318,9 @@
     "password": "uwish",
     "expiresAt": "2027-01-28",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "306b4ad29277e384"
+    ],
     "deviceLimit": 1
   },
   {
@@ -325,7 +329,9 @@
     "password": "paris",
     "expiresAt": "2027-01-31",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "325b4d017aa32a60"
+    ],
     "deviceLimit": 1
   },
   {
@@ -334,16 +340,20 @@
     "password": "mrs",
     "expiresAt": "2026-12-25",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "34a1a1a986f3254d"
+    ],
     "deviceLimit": 1
   },
   {
     "id": "3737ae502b6821cb",
     "username": "bian",
     "password": "bian",
-    "expiresAt": "2027-10-12",
+    "expiresAt": "0",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "3737ae502b6821cb"
+    ],
     "deviceLimit": 1
   },
   {
