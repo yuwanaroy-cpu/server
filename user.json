@@ -577,7 +577,9 @@
     "password": "all",
     "expiresAt": "2027-01-03",
     "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "404e657d42ff49c6"
+    ],
     "deviceLimit": 1
   },
   {
@@ -586,34 +588,9 @@
     "password": "homicide",
     "expiresAt": "2027-04-12",
     "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "7fff05865b223671",
-    "username": "note8",
-    "password": "note8",
-    "expiresAt": "2026-12-30",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "80a00a47108d8540",
-    "username": "adit",
-    "password": "nmax",
-    "expiresAt": "2026-12-31",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1
-  },
-  {
-    "id": "8285f430150d2f2a",
-    "username": "clone",
-    "password": "clone",
-    "expiresAt": "2026-12-29",
-    "allowOffline": true,
-    "devices": [],
+    "devices": [
+      "735785352934e913"
+    ],
     "deviceLimit": 1
   },
   {
