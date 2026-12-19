@@ -28,9 +28,10 @@
     "allowOffline": true,
     "devices": [
       "9872d3cdd139b8ff",
-      "fa310a28d7b0556c"
+      "fa310a28d7b0556c",
+      "29ada81df05aab12"
     ],
-    "deviceLimit": 2,
+    "deviceLimit": 3,
     "role": "admin"
   },
   {
