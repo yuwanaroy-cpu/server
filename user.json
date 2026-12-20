@@ -185,7 +185,8 @@
     "expiresAt": "0",
     "allowOffline": true,
     "devices": [
-      "14b3e42ad88f36f1"
+      "14b3e42ad88f36f1",
+      "2d4fdea7dcc5cfc6"
     ],
     "deviceLimit": 1,
     "plan": "lifetime"
@@ -804,17 +805,6 @@
     "allowOffline": true,
     "devices": [
       "c8b6024cc8cb5531"
-    ],
-    "deviceLimit": 1
-  },
-  {
-    "id": "2636e8f0c364fc1b",
-    "username": "kumis",
-    "password": "kumis",
-    "expiresAt": "0",
-    "allowOffline": true,
-    "devices": [
-      "2636e8f0c364fc1b"
     ],
     "deviceLimit": 1
   },
