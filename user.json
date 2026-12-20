@@ -983,17 +983,6 @@
     "deviceLimit": 1
   },
   {
-    "id": "91f4006cb0248758",
-    "username": "rani2",
-    "password": "rani2",
-    "expiresAt": "2027-01-09",
-    "allowOffline": true,
-    "devices": [
-      "91f4006cb0248758"
-    ],
-    "deviceLimit": 1
-  },
-  {
     "id": "fb9b95ce2a795673",
     "username": "sander",
     "password": "sander",
