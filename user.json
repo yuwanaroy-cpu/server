@@ -452,7 +452,8 @@
     "expiresAt": "2026-12-26",
     "allowOffline": true,
     "devices": [
-      "56f8498ca0c2aa46"
+      "56f8498ca0c2aa46",
+      "91f4006cb0248758"
     ],
     "deviceLimit": 1
   },
