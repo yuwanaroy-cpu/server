@@ -850,18 +850,8 @@
     "devices": [
       "d0c6064af93417c4"
     ],
-    "deviceLimit": 1
-  },
-  {
-    "id": "d5bf54fa36e8ab4d",
-    "username": "willy",
-    "password": "willy",
-    "expiresAt": "2026-12-19",
-    "allowOffline": true,
-    "devices": [
-      "d5bf54fa36e8ab4d"
-    ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "plan": "vip"
   },
   {
     "id": "dd6df0068bd20484",
