@@ -975,34 +975,10 @@
     "id": "fb9b95ce2a795673",
     "username": "sander",
     "password": "sander",
-    "expiresAt": "2027-01-09",
-    "allowOffline": true,
-    "devices": [
-      "fb9b95ce2a795673"
-    ],
-    "deviceLimit": 1
-  },
-  {
-    "id": "fab0527f7619aaa8",
-    "username": "sander2",
-    "password": "sander2",
-    "expiresAt": "2027-01-09",
-    "allowOffline": true,
-    "devices": [
-      "fab0527f7619aaa8"
-    ],
-    "deviceLimit": 1
-  },
-  {
-    "id": "6d6941eefa8a79e4",
-    "username": "sander3",
-    "password": "sander3",
     "expiresAt": "2027-01-10",
     "allowOffline": true,
-    "devices": [
-      "6d6941eefa8a79e4"
-    ],
-    "deviceLimit": 1
+    "devices": [],
+    "deviceLimit": 3
   },
   {
     "id": "709fdf5d375f44bd",
