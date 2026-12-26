@@ -108,20 +108,6 @@
     "banned": false
   },
   {
-    "id": "0be52926dd6774d4",
-    "username": "rio",
-    "password": "rio",
-    "expiresAt": "2026-12-22",
-    "allowOffline": true,
-    "devices": [
-      "0be52926dd6774d4"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
     "id": "0c368eb232bdb9e0",
     "username": "idris",
     "password": "idris",
@@ -1201,7 +1187,7 @@
     "id": "a6536b5684648836",
     "username": "mbg",
     "password": "mbg",
-    "expiresAt": "2026-12-23",
+    "expiresAt": "2027-01-16",
     "allowOffline": true,
     "devices": [
       "a6536b5684648836"
