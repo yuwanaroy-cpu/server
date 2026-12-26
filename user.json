@@ -753,9 +753,7 @@
     "password": "ok",
     "expiresAt": "0",
     "allowOffline": true,
-    "devices": [
-      "855a1ae12909cdd2"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
