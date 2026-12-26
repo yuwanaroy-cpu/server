@@ -1,6 +1,15 @@
 [
   {
     "id": "",
+    "username": "mbg",
+    "password": "mbg",
+    "expiresAt": "2027-01-11",
+    "allowOffline": true,
+    "devices": [],
+    "deviceLimit": 1
+  },
+  {
+    "id": "",
     "username": "riota",
     "password": "riota",
     "expiresAt": "2027-01-25",
