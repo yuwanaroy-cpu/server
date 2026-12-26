@@ -1,6 +1,54 @@
 [
   {
     "id": "",
+    "username": "heru",
+    "password": "heru",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "0",
+    "deviceLimit": 1,
+    "devices": []
+  },
+  {
+    "id": "",
+    "username": "nasir",
+    "password": "ziel",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "0",
+    "deviceLimit": 1,
+    "devices": []
+  },
+  {
+    "id": "",
+    "username": "supan",
+    "password": "supan",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "0",
+    "deviceLimit": 1,
+    "devices": []
+  },
+  {
+    "id": "",
+    "username": "bos",
+    "password": "jes",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "0",
+    "deviceLimit": 1,
+    "devices": []
+  },
+  {
+    "id": "",
     "username": "cismod",
     "password": "cismod",
     "expiresAt": "0",
