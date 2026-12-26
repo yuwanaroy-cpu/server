@@ -243,9 +243,7 @@
     "password": "fredy",
     "expiresAt": "2027-01-03",
     "allowOffline": true,
-    "devices": [
-      "1fde1e0cf2734be5"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
