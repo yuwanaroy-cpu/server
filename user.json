@@ -1,6 +1,18 @@
 [
   {
     "id": "",
+    "username": "riota",
+    "password": "riota",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "2027-01-25",
+    "deviceLimit": 1,
+    "devices": []
+  },
+  {
+    "id": "",
     "username": "al",
     "password": "ghifari",
     "role": "user",
