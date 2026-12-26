@@ -7,7 +7,9 @@
     "allowOffline": true,
     "devices": [],
     "deviceLimit": 0,
-    "plan": "free"
+    "plan": "free",
+    "role": "user",
+    "banned": false
   },
   {
     "id": "",
@@ -20,7 +22,9 @@
       "fa310a28d7b0556c"
     ],
     "deviceLimit": 2,
-    "role": "admin"
+    "role": "admin",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "01f4151bd2b8c868",
@@ -31,7 +35,10 @@
     "devices": [
       "01f4151bd2b8c868"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "02e6ab1035c77004",
@@ -42,7 +49,10 @@
     "devices": [
       "02e6ab1035c77004"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "0402961640065c9b",
@@ -53,7 +63,10 @@
     "devices": [
       "0402961640065c9b"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "0591181b6b81ccd7",
@@ -64,7 +77,10 @@
     "devices": [
       "0591181b6b81ccd7"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "06273a2d68be5164",
@@ -75,7 +91,10 @@
     "devices": [
       "06273a2d68be5164"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "0b98c1fe8a571f6c",
@@ -86,7 +105,10 @@
     "devices": [
       "0b98c1fe8a571f6c"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "0be52926dd6774d4",
@@ -97,7 +119,10 @@
     "devices": [
       "0be52926dd6774d4"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "0c368eb232bdb9e0",
@@ -106,7 +131,10 @@
     "expiresAt": "2027-01-22",
     "allowOffline": true,
     "devices": [],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "0e2f82ec5bc1f9be",
@@ -117,7 +145,10 @@
     "devices": [
       "0e2f82ec5bc1f9be"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "1108733c7f2d7b93",
@@ -128,7 +159,10 @@
     "devices": [
       "1108733c7f2d7b93"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "1212b0f7edc389ce",
@@ -139,7 +173,10 @@
     "devices": [
       "1212b0f7edc389ce"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "14b3e42ad88f36f1",
@@ -151,7 +188,9 @@
       "14b3e42ad88f36f1"
     ],
     "deviceLimit": 1,
-    "plan": "lifetime"
+    "plan": "lifetime",
+    "role": "user",
+    "banned": false
   },
   {
     "id": "170cb6b62ee311eb",
@@ -162,7 +201,10 @@
     "devices": [
       "170cb6b62ee311eb"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "17b1c4637a8fdab8",
@@ -171,7 +213,10 @@
     "expiresAt": "2026-12-21",
     "allowOffline": true,
     "devices": [],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "19122359cd0b7e36",
@@ -180,7 +225,10 @@
     "expiresAt": "2027-01-22",
     "allowOffline": true,
     "devices": [],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "1a2d217986e47cfd",
@@ -189,7 +237,10 @@
     "expiresAt": "2027-01-12",
     "allowOffline": true,
     "devices": [],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "1a46b689ed379746",
@@ -198,7 +249,10 @@
     "expiresAt": "2027-01-24",
     "allowOffline": true,
     "devices": [],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "1d4898a46ae8795f",
@@ -207,7 +261,10 @@
     "expiresAt": "2027-01-28",
     "allowOffline": true,
     "devices": [],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "e21cd531ddcfbeb8",
@@ -218,7 +275,10 @@
     "devices": [
       "e21cd531ddcfbeb8"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "1fde1e0cf2734be5",
@@ -229,7 +289,10 @@
     "devices": [
       "1fde1e0cf2734be5"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "4377180f8bc838f4",
@@ -240,7 +303,10 @@
     "devices": [
       "4377180f8bc838f4"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "22e3b8e1b0b8be9e",
@@ -251,7 +317,10 @@
     "devices": [
       "22e3b8e1b0b8be9e"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "23aaed0ca3d04986",
@@ -262,7 +331,10 @@
     "devices": [
       "23aaed0ca3d04986"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "011a7341cdf77572",
@@ -273,7 +345,10 @@
     "devices": [
       "011a7341cdf77572"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "306b4ad29277e384",
@@ -284,7 +359,10 @@
     "devices": [
       "306b4ad29277e384"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "325b4d017aa32a60",
@@ -295,7 +373,10 @@
     "devices": [
       "325b4d017aa32a60"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "34a1a1a986f3254d",
@@ -306,7 +387,10 @@
     "devices": [
       "34a1a1a986f3254d"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "3737ae502b6821cb",
@@ -317,7 +401,10 @@
     "devices": [
       "3737ae502b6821cb"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "4401a982c6f9fe81",
@@ -328,7 +415,10 @@
     "devices": [
       "4401a982c6f9fe81"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "4712d97479a7ab35",
@@ -339,7 +429,10 @@
     "devices": [
       "4712d97479a7ab35"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "4faa6641b8d7d02a",
@@ -350,7 +443,10 @@
     "devices": [
       "4faa6641b8d7d02a"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "51091e2ae1c2f333",
@@ -361,7 +457,10 @@
     "devices": [
       "51091e2ae1c2f333"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "51cacd03b4169a35",
@@ -372,7 +471,10 @@
     "devices": [
       "51cacd03b4169a35"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "51f4a83f48a2c438",
@@ -383,7 +485,10 @@
     "devices": [
       "51f4a83f48a2c438"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "549894fbef895d01",
@@ -395,7 +500,9 @@
       "549894fbef895d01"
     ],
     "deviceLimit": 1,
-    "plan": "lifetime"
+    "plan": "lifetime",
+    "role": "user",
+    "banned": false
   },
   {
     "id": "56f8498ca0c2aa46",
@@ -406,7 +513,10 @@
     "devices": [
       "56f8498ca0c2aa46"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "594c9b98d800b88c",
@@ -417,7 +527,10 @@
     "devices": [
       "594c9b98d800b88c"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "604df34a1f56431c",
@@ -428,7 +541,10 @@
     "devices": [
       "604df34a1f56431c"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "6193d0d16e1eedbf",
@@ -439,7 +555,10 @@
     "devices": [
       "6193d0d16e1eedbf"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "637f9328e06912c8",
@@ -450,7 +569,10 @@
     "devices": [
       "637f9328e06912c8"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "d32024023225d63c",
@@ -461,7 +583,10 @@
     "devices": [
       "d32024023225d63c"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "67410618c618ff5e",
@@ -472,7 +597,10 @@
     "devices": [
       "67410618c618ff5e"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "69e252466ebf1812",
@@ -483,7 +611,10 @@
     "devices": [
       "69e252466ebf1812"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "6c58a401fd2b0976",
@@ -494,7 +625,10 @@
     "devices": [
       "6c58a401fd2b0976"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "6e624c497427f2e2",
@@ -505,7 +639,10 @@
     "devices": [
       "6e624c497427f2e2"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "6e90cff92bf93705",
@@ -516,7 +653,10 @@
     "devices": [
       "6e90cff92bf93705"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "70c7d5b6a6be59e1",
@@ -527,7 +667,10 @@
     "devices": [
       "70c7d5b6a6be59e1"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "404e657d42ff49c6",
@@ -538,7 +681,10 @@
     "devices": [
       "404e657d42ff49c6"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "735785352934e913",
@@ -549,7 +695,10 @@
     "devices": [
       "735785352934e913"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "8297a7aef2f79753",
@@ -560,7 +709,10 @@
     "devices": [
       "8297a7aef2f79753"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "8389e0d782c16e6c",
@@ -571,7 +723,10 @@
     "devices": [
       "8389e0d782c16e6c"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "8a3c1e166304c3a8",
@@ -582,7 +737,10 @@
     "devices": [
       "8a3c1e166304c3a8"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "8b96441c1f6aaea7",
@@ -593,7 +751,10 @@
     "devices": [
       "8b96441c1f6aaea7"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "855a1ae12909cdd2",
@@ -604,7 +765,10 @@
     "devices": [
       "855a1ae12909cdd2"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "995f772d82c2d3db",
@@ -615,7 +779,10 @@
     "devices": [
       "995f772d82c2d3db"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "db361bd603debad5",
@@ -626,7 +793,10 @@
     "devices": [
       "db361bd603debad5"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "1185d36c6ac8a0d0",
@@ -637,7 +807,10 @@
     "devices": [
       "1185d36c6ac8a0d0"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "a3e941356d1fc405",
@@ -648,7 +821,10 @@
     "devices": [
       "a3e941356d1fc405"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "a68f2e486f705b23",
@@ -659,7 +835,10 @@
     "devices": [
       "a68f2e486f705b23"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "aab264bcaea5e9e1",
@@ -670,7 +849,10 @@
     "devices": [
       "aab264bcaea5e9e1"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "aabc92e251bdca4b",
@@ -681,7 +863,10 @@
     "devices": [
       "aabc92e251bdca4b"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "ac3be8ed79c6cc37",
@@ -692,7 +877,10 @@
     "devices": [
       "ac3be8ed79c6cc37"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "b78bdd17dd03fec3",
@@ -703,7 +891,10 @@
     "devices": [
       "b78bdd17dd03fec3"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "bc1a4591c757c5db",
@@ -714,7 +905,10 @@
     "devices": [
       "bc1a4591c757c5db"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "bce4d8f9c0ac62f5",
@@ -725,7 +919,10 @@
     "devices": [
       "bce4d8f9c0ac62f5"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "bdfbca76d0b83440",
@@ -736,7 +933,10 @@
     "devices": [
       "bdfbca76d0b83440"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "bf0485e92fae6327",
@@ -747,7 +947,10 @@
     "devices": [
       "bf0485e92fae6327"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "c8b6024cc8cb5531",
@@ -758,7 +961,10 @@
     "devices": [
       "c8b6024cc8cb5531"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "2636e8f0c364fc1b",
@@ -769,7 +975,10 @@
     "devices": [
       "2636e8f0c364fc1b"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "cfec4ad530587246",
@@ -780,7 +989,10 @@
     "devices": [
       "cfec4ad530587246"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "cfec4ad530587246",
@@ -791,7 +1003,10 @@
     "devices": [
       "cfec4ad530587246"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "cfec4ad530587246",
@@ -802,7 +1017,10 @@
     "devices": [
       "cfec4ad530587246"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "d0c6064af93417c4",
@@ -813,7 +1031,10 @@
     "devices": [
       "d0c6064af93417c4"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "d5bf54fa36e8ab4d",
@@ -824,7 +1045,10 @@
     "devices": [
       "d5bf54fa36e8ab4d"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "dd6df0068bd20484",
@@ -835,7 +1059,10 @@
     "devices": [
       "dd6df0068bd20484"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "f426eba531d038b2",
@@ -846,7 +1073,10 @@
     "devices": [
       "f426eba531d038b2"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "e0ed033132b6c6cb",
@@ -857,7 +1087,10 @@
     "devices": [
       "e0ed033132b6c6cb"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "f06d02d71c53b0a5",
@@ -868,7 +1101,10 @@
     "devices": [
       "f06d02d71c53b0a5"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "f0a97948a43d1453",
@@ -879,7 +1115,10 @@
     "devices": [
       "f0a97948a43d1453"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "f45ce2f7e35f43fe",
@@ -888,7 +1127,10 @@
     "expiresAt": "0",
     "allowOffline": true,
     "devices": [],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "f899167d168a00d0",
@@ -899,7 +1141,10 @@
     "devices": [
       "f899167d168a00d0"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "fabdc30dbabc7c66",
@@ -910,7 +1155,10 @@
     "devices": [
       "fabdc30dbabc7c66"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "fe5769c731fd20d7",
@@ -919,7 +1167,10 @@
     "expiresAt": "2026-12-26",
     "allowOffline": true,
     "devices": [],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "411c5b7d2264f39d",
@@ -930,7 +1181,10 @@
     "devices": [
       "411c5b7d2264f39d"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "03b0cb31aba195ef",
@@ -941,7 +1195,10 @@
     "devices": [
       "03b0cb31aba195ef"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "a6536b5684648836",
@@ -952,7 +1209,10 @@
     "devices": [
       "a6536b5684648836"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "91f4006cb0248758",
@@ -963,7 +1223,10 @@
     "devices": [
       "91f4006cb0248758"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "2da1d5d74b913a5c",
@@ -974,7 +1237,10 @@
     "devices": [
       "2da1d5d74b913a5c"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "fab0527f7619aaa8",
@@ -985,7 +1251,10 @@
     "devices": [
       "fab0527f7619aaa8"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "6d6941eefa8a79e4",
@@ -996,7 +1265,10 @@
     "devices": [
       "6d6941eefa8a79e4"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "709fdf5d375f44bd",
@@ -1007,7 +1279,10 @@
     "devices": [
       "709fdf5d375f44bd"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   },
   {
     "id": "16650cae435a31a6",
@@ -1018,6 +1293,9 @@
     "devices": [
       "16650cae435a31a6"
     ],
-    "deviceLimit": 1
+    "deviceLimit": 1,
+    "role": "user",
+    "plan": "vip",
+    "banned": false
   }
 ]
