@@ -67,9 +67,7 @@
     "password": "budi",
     "expiresAt": "2026-12-27",
     "allowOffline": true,
-    "devices": [
-      "02e6ab1035c77004"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
@@ -1073,9 +1071,7 @@
     "password": "irawan",
     "expiresAt": "2027-01-23",
     "allowOffline": true,
-    "devices": [
-      "f0a97948a43d1453"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
