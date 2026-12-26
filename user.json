@@ -5,11 +5,8 @@
     "password": "cismod",
     "expiresAt": "0",
     "allowOffline": true,
-    "devices": [
-      "9872d3cdd139b8ff",
-      "fa310a28d7b0556c"
-    ],
-    "deviceLimit": 2,
+    "devices": [],
+    "deviceLimit": 4,
     "role": "admin",
     "plan": "vip",
     "banned": false
