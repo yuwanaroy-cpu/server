@@ -87,9 +87,7 @@
     "password": "octa",
     "expiresAt": "2027-02-16",
     "allowOffline": true,
-    "devices": [
-      "0b98c1fe8a571f6c"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
