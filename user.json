@@ -1,7 +1,139 @@
-{
-  "appName": "",
-  "joinUrl": "",
-  "joinText": "",
-  "joinEnabled": true,
-  "users": {}
+"username": "mang",
+      "password": "cuanki",
+      "expiresAt": "0",
+      "allowOffline": true,
+      "devices": [],
+      "deviceLimit": 1
+    },
+    {
+      "id": "f899167d168a00d0",
+      "username": "Adam",
+      "password": "driver",
+      "expiresAt": "2027-09-12",
+      "allowOffline": true,
+      "devices": [
+        "f899167d168a00d0"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "fabdc30dbabc7c66",
+      "username": "naila",
+      "password": "iqbal",
+      "expiresAt": "2027-03-02",
+      "allowOffline": true,
+      "devices": [
+        "fabdc30dbabc7c66"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "fe5769c731fd20d7",
+      "username": "dion",
+      "password": "dion",
+      "expiresAt": "2026-12-26",
+      "allowOffline": true,
+      "devices": [],
+      "deviceLimit": 1
+    },
+    {
+      "id": "411c5b7d2264f39d",
+      "username": "hasbi",
+      "password": "hasbi",
+      "expiresAt": "2027-01-06",
+      "allowOffline": true,
+      "devices": [
+        "411c5b7d2264f39d"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "03b0cb31aba195ef",
+      "username": "magang",
+      "password": "magang",
+      "expiresAt": "2027-02-08",
+      "allowOffline": true,
+      "devices": [
+        "03b0cb31aba195ef"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "a6536b5684648836",
+      "username": "mbg",
+      "password": "mbg",
+      "expiresAt": "2026-12-23",
+      "allowOffline": true,
+      "devices": [
+        "a6536b5684648836"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "91f4006cb0248758",
+      "username": "rani2",
+      "password": "rani2",
+      "expiresAt": "2027-01-09",
+      "allowOffline": true,
+      "devices": [
+        "91f4006cb0248758"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "2da1d5d74b913a5c",
+      "username": "sander",
+      "password": "sander",
+      "expiresAt": "2027-01-09",
+      "allowOffline": true,
+      "devices": [
+        "2da1d5d74b913a5c"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "fab0527f7619aaa8",
+      "username": "sander2",
+      "password": "sander2",
+      "expiresAt": "2027-01-09",
+      "allowOffline": true,
+      "devices": [
+        "fab0527f7619aaa8"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "6d6941eefa8a79e4",
+      "username": "sander3",
+      "password": "sander3",
+      "expiresAt": "2027-01-10",
+      "allowOffline": true,
+      "devices": [
+        "6d6941eefa8a79e4"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "709fdf5d375f44bd",
+      "username": "muchlis",
+      "password": "muchlis",
+      "expiresAt": "2027-03-12",
+      "allowOffline": true,
+      "devices": [
+        "709fdf5d375f44bd"
+      ],
+      "deviceLimit": 1
+    },
+    {
+      "id": "16650cae435a31a6",
+      "username": "kurus",
+      "password": "kurus",
+      "expiresAt": "2027-01-14",
+      "allowOffline": true,
+      "devices": [
+        "16650cae435a31a6"
+      ],
+      "deviceLimit": 1
+    }
+  ]
 }
