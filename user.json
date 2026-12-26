@@ -48,20 +48,6 @@
     "banned": false
   },
   {
-    "id": "01f4151bd2b8c868",
-    "username": "fadhil",
-    "password": "fadhil",
-    "expiresAt": "2026-12-23",
-    "allowOffline": true,
-    "devices": [
-      "01f4151bd2b8c868"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
     "id": "02e6ab1035c77004",
     "username": "budi",
     "password": "budi",
@@ -300,20 +286,6 @@
     "banned": false
   },
   {
-    "id": "22e3b8e1b0b8be9e",
-    "username": "bram",
-    "password": "bram",
-    "expiresAt": "2026-12-25",
-    "allowOffline": true,
-    "devices": [
-      "22e3b8e1b0b8be9e"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
     "id": "23aaed0ca3d04986",
     "username": "dedy",
     "password": "dedy",
@@ -363,20 +335,6 @@
     "allowOffline": true,
     "devices": [
       "325b4d017aa32a60"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
-    "id": "34a1a1a986f3254d",
-    "username": "mrs",
-    "password": "mrs",
-    "expiresAt": "2026-12-25",
-    "allowOffline": true,
-    "devices": [
-      "34a1a1a986f3254d"
     ],
     "deviceLimit": 1,
     "role": "user",
@@ -461,20 +419,6 @@
     "allowOffline": true,
     "devices": [
       "51cacd03b4169a35"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
-    "id": "51f4a83f48a2c438",
-    "username": "vegeta",
-    "password": "vegeta",
-    "expiresAt": "2026-12-21",
-    "allowOffline": true,
-    "devices": [
-      "51f4a83f48a2c438"
     ],
     "deviceLimit": 1,
     "role": "user",
@@ -957,20 +901,6 @@
   },
   {
     "id": "cfec4ad530587246",
-    "username": "naruto",
-    "password": "naruto",
-    "expiresAt": "2026-12-20",
-    "allowOffline": true,
-    "devices": [
-      "cfec4ad530587246"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
-    "id": "cfec4ad530587246",
     "username": "putra",
     "password": "agil",
     "expiresAt": "0",
@@ -998,20 +928,6 @@
     "banned": false
   },
   {
-    "id": "d5bf54fa36e8ab4d",
-    "username": "willy",
-    "password": "willy",
-    "expiresAt": "2026-12-19",
-    "allowOffline": true,
-    "devices": [
-      "d5bf54fa36e8ab4d"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
     "id": "dd6df0068bd20484",
     "username": "zainal",
     "password": "zainal",
@@ -1019,34 +935,6 @@
     "allowOffline": true,
     "devices": [],
     "deviceLimit": 3,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
-    "id": "f426eba531d038b2",
-    "username": "fatwa",
-    "password": "fatwa",
-    "expiresAt": "2026-12-24",
-    "allowOffline": true,
-    "devices": [
-      "f426eba531d038b2"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
-    "id": "e0ed033132b6c6cb",
-    "username": "eltar",
-    "password": "eltar",
-    "expiresAt": "2026-12-22",
-    "allowOffline": true,
-    "devices": [
-      "e0ed033132b6c6cb"
-    ],
-    "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
     "banned": false
