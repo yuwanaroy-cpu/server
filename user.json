@@ -22,7 +22,9 @@
       "banned": false,
       "expiresAt": "0",
       "deviceLimit": 4,
-      "devices": []
+      "devices": [
+        "9872d3cdd139b8ff"
+      ]
     }
   }
 }
