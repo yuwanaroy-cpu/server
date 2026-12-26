@@ -1117,9 +1117,7 @@
     "password": "hasbi",
     "expiresAt": "2027-01-06",
     "allowOffline": true,
-    "devices": [
-      "411c5b7d2264f39d"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
