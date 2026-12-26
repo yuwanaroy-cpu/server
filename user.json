@@ -3,28 +3,5 @@
   "joinUrl": "",
   "joinText": "",
   "joinEnabled": true,
-  "users": {
-    "fathur": {
-      "id": "",
-      "password": "fathur",
-      "role": "user",
-      "plan": "vip",
-      "banned": false,
-      "expiresAt": "0",
-      "deviceLimit": 1,
-      "devices": []
-    },
-    "cismod": {
-      "id": "",
-      "password": "cismod",
-      "role": "admin",
-      "plan": "vip",
-      "banned": false,
-      "expiresAt": "0",
-      "deviceLimit": 4,
-      "devices": [
-        "9872d3cdd139b8ff"
-      ]
-    }
-  }
+  "users": {}
 }
