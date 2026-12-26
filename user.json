@@ -491,9 +491,7 @@
     "password": "naf",
     "expiresAt": "2027-01-02",
     "allowOffline": true,
-    "devices": [
-      "604df34a1f56431c"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
