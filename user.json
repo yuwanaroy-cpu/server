@@ -1076,18 +1076,6 @@
     "banned": false
   },
   {
-    "id": "fe5769c731fd20d7",
-    "username": "dion",
-    "password": "dion",
-    "expiresAt": "2026-12-26",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
     "id": "411c5b7d2264f39d",
     "username": "hasbi",
     "password": "hasbi",
