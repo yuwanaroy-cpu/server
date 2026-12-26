@@ -73,15 +73,6 @@
   },
   {
     "id": "",
-    "username": "cimangcu",
-    "password": "cimangcu",
-    "expiresAt": "2026-12-26",
-    "allowOffline": true,
-    "devices": [],
-    "deviceLimit": 0
-  },
-  {
-    "id": "",
     "username": "trial",
     "password": "trial",
     "expiresAt": "2026-12-24",
