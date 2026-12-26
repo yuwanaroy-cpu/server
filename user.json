@@ -1,6 +1,18 @@
 [
   {
     "id": "",
+    "username": "ryan",
+    "password": "ryan",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "2027-01-19",
+    "deviceLimit": 1,
+    "devices": []
+  },
+  {
+    "id": "",
     "username": "naruto",
     "password": "naruto",
     "role": "user",
