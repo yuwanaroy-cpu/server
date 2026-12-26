@@ -255,9 +255,7 @@
     "password": "jemundo",
     "expiresAt": "0",
     "allowOffline": true,
-    "devices": [
-      "4377180f8bc838f4"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
