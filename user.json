@@ -571,9 +571,7 @@
     "password": "sevila",
     "expiresAt": "0",
     "allowOffline": true,
-    "devices": [
-      "6e624c497427f2e2"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
