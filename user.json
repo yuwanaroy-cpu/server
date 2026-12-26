@@ -191,10 +191,8 @@
     "password": "kumis",
     "expiresAt": "0",
     "allowOffline": true,
-    "devices": [
-      "14b3e42ad88f36f1"
-    ],
-    "deviceLimit": 1,
+    "devices": [],
+    "deviceLimit": 2,
     "plan": "lifetime",
     "role": "user",
     "banned": false
@@ -939,20 +937,6 @@
     "allowOffline": true,
     "devices": [
       "c8b6024cc8cb5531"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
-    "id": "2636e8f0c364fc1b",
-    "username": "kumis",
-    "password": "kumis",
-    "expiresAt": "0",
-    "allowOffline": true,
-    "devices": [
-      "2636e8f0c364fc1b"
     ],
     "deviceLimit": 1,
     "role": "user",
