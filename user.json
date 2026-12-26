@@ -1,6 +1,18 @@
 [
   {
     "id": "",
+    "username": "enno",
+    "password": "enno",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "2027-01-25",
+    "deviceLimit": 1,
+    "devices": []
+  },
+  {
+    "id": "",
     "username": "isan",
     "password": "isan",
     "role": "user",
