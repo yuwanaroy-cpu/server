@@ -681,9 +681,7 @@
     "password": "all",
     "expiresAt": "2027-01-03",
     "allowOffline": true,
-    "devices": [
-      "404e657d42ff49c6"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
