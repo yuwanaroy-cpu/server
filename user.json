@@ -1,6 +1,18 @@
 [
   {
     "id": "",
+    "username": "supan",
+    "password": "supan",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "0",
+    "deviceLimit": 1,
+    "devices": []
+  },
+  {
+    "id": "",
     "username": "vegeta",
     "password": "vegeta",
     "role": "user",
