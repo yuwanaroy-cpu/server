@@ -693,9 +693,7 @@
     "password": "homicide",
     "expiresAt": "2027-04-12",
     "allowOffline": true,
-    "devices": [
-      "735785352934e913"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
