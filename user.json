@@ -942,20 +942,6 @@
     "banned": false
   },
   {
-    "id": "bdfbca76d0b83440",
-    "username": "235",
-    "password": "235",
-    "expiresAt": "2027-01-31",
-    "allowOffline": true,
-    "devices": [
-      "bdfbca76d0b83440"
-    ],
-    "deviceLimit": 1,
-    "role": "user",
-    "plan": "vip",
-    "banned": false
-  },
-  {
     "id": "bf0485e92fae6327",
     "username": "zaidan",
     "password": "kang",
