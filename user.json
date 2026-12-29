@@ -1,5 +1,17 @@
 [
   {
+    "id": "cuanki x cimangcu",
+    "username": "cuanki x cimangcu",
+    "password": "",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "0",
+    "deviceLimit": 0,
+    "devices": []
+  },
+  {
     "id": "",
     "username": "jarwo",
     "password": "jarwo",
