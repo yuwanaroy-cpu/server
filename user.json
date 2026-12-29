@@ -903,11 +903,9 @@
     "id": "ac3be8ed79c6cc37",
     "username": "aditya",
     "password": "aditya",
-    "expiresAt": "2026-12-30",
+    "expiresAt": "2027-03-30",
     "allowOffline": true,
-    "devices": [
-      "ac3be8ed79c6cc37"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
