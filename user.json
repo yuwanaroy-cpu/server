@@ -195,11 +195,9 @@
     "id": "0402961640065c9b",
     "username": "123",
     "password": "123",
-    "expiresAt": "2026-12-31",
+    "expiresAt": "2027-01-31",
     "allowOffline": true,
-    "devices": [
-      "0402961640065c9b"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
