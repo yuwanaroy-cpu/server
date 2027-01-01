@@ -67,7 +67,7 @@
     "plan": "vip",
     "banned": false,
     "allowOffline": true,
-    "expiresAt": "2027-01-19",
+    "expiresAt": "2026-12-19",
     "deviceLimit": 1,
     "devices": []
   },
