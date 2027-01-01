@@ -195,7 +195,7 @@
     "id": "0402961640065c9b",
     "username": "123",
     "password": "123",
-    "expiresAt": "2027-01-31",
+    "expiresAt": "2026-12-31",
     "allowOffline": true,
     "devices": [],
     "deviceLimit": 1,
