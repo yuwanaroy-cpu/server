@@ -1,6 +1,18 @@
 [
   {
     "id": "",
+    "username": "trial",
+    "password": "trial",
+    "role": "user",
+    "plan": "vip",
+    "banned": false,
+    "allowOffline": true,
+    "expiresAt": "2027-01-05",
+    "deviceLimit": 1,
+    "devices": []
+  },
+  {
+    "id": "",
     "username": "bos",
     "password": "jes",
     "role": "user",
