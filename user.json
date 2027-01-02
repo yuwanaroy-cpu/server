@@ -827,9 +827,7 @@
     "password": "bahar",
     "expiresAt": "0",
     "allowOffline": true,
-    "devices": [
-      "995f772d82c2d3db"
-    ],
+    "devices": [],
     "deviceLimit": 1,
     "role": "user",
     "plan": "vip",
